@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Matchbrix 1.0.0\n"
+"POT-Creation-Date: 2026-12-22 02:33+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: matchbrix\n"
+
+#: matchbrix.php
+msgid "Matchbrix requires PHP 7.4 or higher."
+msgstr ""
+
+#: matchbrix.php
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: matchbrix.php
+msgid "Matchbrix requires WordPress 6.2 or higher."
+msgstr ""
+
+#: matchbrix.php
+msgid "Matchbrix requires MySQL or MariaDB with InnoDB storage engine enabled."
+msgstr ""
+
+#: matchbrix.php
+msgid "Matchbrix could not create its required database tables. Please verify InnoDB and database permissions."
+msgstr ""
+
+#: matchbrix.php
+msgid "Open Matchbrix"
+msgstr ""
+
+#: matchbrix.php
+msgid "Matchbrix requires WooCommerce 8.0 or later to be installed and active. No reconciliation actions are loaded."
+msgstr ""
+
+#: src/WordPress/AdminController.php
+msgid "Matchbrix"
+msgstr ""
+
+#: src/WordPress/AdminController.php
+msgid "You do not have permission to view Matchbrix."
+msgstr ""
+
+#: src/WordPress/AdminController.php
+msgid "Permission denied."
+msgstr ""
+
+#: src/WordPress/AdminController.php
+msgid "Method not allowed."
+msgstr ""
+
+#: src/WordPress/AdminController.php
+msgid "You do not have permission for this action."
+msgstr ""
